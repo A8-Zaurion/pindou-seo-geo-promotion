@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "拼豆拾趣-草稿自动滚到封面与发布区",
+  "version": "1.0.0",
+  "description": "打开五大平台草稿编辑页时，自动平滑滚动到底部的封面选择与发布按钮位置（仅滚动，不点击、零风险、0 Token）",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://baijiahao.baidu.com/builder/rc/edit*",
+        "*://mp.toutiao.com/profile_v4/graphic/publish*",
+        "*://member.bilibili.com/platform/upload/text/*",
+        "*://zhuanlan.zhihu.com/p/*/edit*",
+        "*://zhuanlan.zhihu.com/write*",
+        "*://mp.weixin.qq.com/cgi-bin/appmsg*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
