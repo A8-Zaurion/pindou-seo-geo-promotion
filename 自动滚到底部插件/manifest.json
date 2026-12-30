@@ -1,8 +1,14 @@
 {
   "manifest_version": 3,
   "name": "拼豆拾趣-草稿自动滚到封面与发布区",
-  "version": "1.0.0",
-  "description": "打开五大平台草稿编辑页时，自动平滑滚动到底部的封面选择与发布按钮位置（仅滚动，不点击、零风险、0 Token）",
+  "version": "1.1.0",
+  "description": "打开五大平台草稿编辑页时自动滚到底部封面与发布区，并自动清理头条推送残留的空白辅助标签页（仅滚动与清理空白页，不点击发布、零风险、0 Token）",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
   "content_scripts": [
     {
       "matches": [
